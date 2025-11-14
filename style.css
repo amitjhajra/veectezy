@@ -1,0 +1,316 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+/* Utility class  */
+
+.flex{
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+
+/* Utility class */
+body{
+  font-family: "Ubuntu", sans-serif;
+}
+nav{
+  /* gap: 150px; */
+  justify-content: space-between;
+  margin: 20px 30px;
+  height: 45px;
+}
+
+.nav-left img{
+  width: 7vw;
+  height: 6vh;
+
+
+}
+.nav-left ul{
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-left ul li a{
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  
+}
+.nav-right ul{
+  list-style: none;
+  gap: 20px;
+  
+}
+
+.nav-right ul li a{
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+
+/* Nav right Buttons  */
+
+.signin{
+  width: 9vw;
+  height: 45px;
+  background-color: #FF7900;
+  line-height: 45px;
+  /* align-items: center; */
+  padding-left: 2.3vw;
+  border-radius: 10px;
+  color: #FFFFFF;
+  transition: transform .2s ease-in-out;
+}
+.signin:hover{
+  transform: scale(1.2);
+}
+.login{
+  width: 9vw;
+  height: 45px;
+  background-color: #F3F4F5;
+  color: #0E2332;
+  line-height: 45px;
+  /* align-items: center; */
+  padding-left: 2.9vw;
+  border-radius: 10px;
+}
+.login:hover{
+  transform: scale(1.2);
+}
+.plans{
+  width: 5vw;
+  height: 45px;
+  line-height: 45px;
+  background-color: #FFFFFF;
+  color: #0E2332;
+  padding-left: 1vw;
+  border-radius: 10px;
+}
+.plans:hover{
+  background-color: #c1c3c5;
+}
+
+/* Hero section  */
+
+.hero-content{
+  flex-direction: column;
+  gap: 20px;
+  width: 100vw;
+  height: 45vh;
+  background-image: url('sec1-bg.webp');
+  background-size: cover;
+  padding: 50px 20px;
+  color: white;
+}
+
+.search-bar{
+  display: flex;
+  height: 7vh;
+  width: 45vw;
+  background-color: aliceblue;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.search-bar input{
+  flex-grow: 1;
+  height: 6vh;
+}
+.search-bar input, 
+.search-bar select,
+.search-bar button{
+  border: none;
+  padding: 15px;
+  font-size: 16px;
+  
+}
+
+.hero-type{
+  gap: 20px;
+  color: white;
+}
+
+.tag{
+  background-color: rgba(43, 5, 5, 0.2);;
+  color: white;
+  font-size: 16px;
+  border-radius: 100px;
+  padding: 10px 20px;
+}
+.tag:hover{
+  background-color: rgba(73, 7, 7, 0.5);
+  cursor: pointer;
+}
+
+
+/* Browse types */
+.content-type{
+  margin: 30px 50px;
+}
+.content-type h1{
+margin: 15px 0;
+text-align: center;
+}
+.type-grid{
+  gap: 10px;
+}
+.type-card img{
+  width: 12vw;
+  height: 15vh;
+  border-radius: 10px;
+}
+.type-card{
+  text-align: center;
+  width: 12vw;
+}
+
+
+
+/* Popular Images section  */
+.popular-images h1{
+  text-align: center;
+}
+.popular-images{
+  margin: 20px 40px;
+}
+.image-grid{
+  gap: 25px;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+.image-card img{
+  width: 17vw;
+  height: 21vh;
+  margin-top: 15px;
+
+}
+
+/* Section Why vecctezy   */
+
+.why h1{
+  text-align: center;
+  margin-bottom: 15px;
+
+}
+.why{
+  margin: 20px 80px;
+ 
+}
+
+.why-content{
+  gap: 10px;
+
+}
+.why-card{
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+.why-card img{
+  width: 10vw;
+  height: 12vh;
+}
+.why-card h3,span{
+  text-align: center;
+}
+.why-card span{
+  color: #6E7B84;
+  margin-top: 19px;
+}
+
+/* Create Section  */
+
+.create-content{
+  flex-direction: column;
+  gap: 30px;
+  color: white;
+  background-image: url('sec1-bg.webp');
+  height: 45vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top:30px ;
+}
+.create-content h1{
+  font-weight: 1700px;
+
+}
+.create-content span{
+  font-weight: 600px;
+  font-size: 18px;
+}
+.create-content button{
+  width: 8vw;
+  height: 6vh;
+  border-radius: 20px;
+  color: black;
+}
+.small span{
+  font-size: 14px;
+}
+.small a{
+  font-size: 14px;
+  text-decoration: none;
+  text-decoration: underline;
+  color: white;
+}
+
+
+
+/* Footer  */
+.footer{
+  /* 0 */
+  margin: 20px 40px;
+  padding: 15px;
+  background-color: #0e2332;
+}
+.footer-sec{
+  gap: 30px;
+  padding: 10px 150px;
+  justify-content: space-between;
+  color: white;
+}
+.sec ul{
+  list-style: none;
+}
+.sec ul li{
+  font-size: 14px;
+  font-weight: lighter;
+  padding: 5px 0;
+  color: #6E7B84;
+}
+
+.desc img{
+  width: 7vw;
+  height: 5vh;
+  margin-left: 100px;
+
+}
+.desc{
+  margin-left: 40px;
+  justify-content: space-between;
+  /* border-top: 0.5px solid white;
+  border-bottom: 0.5px solid white; */
+}
+.desc-left{
+  gap: 15px;
+}
+.desc-right ul{
+  list-style: none;
+  gap: 15px;
+}
+.desc-right ul li a{
+  text-decoration: none;
+  color: white;
+
+}
